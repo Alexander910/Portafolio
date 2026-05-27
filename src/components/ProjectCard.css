@@ -1,0 +1,173 @@
+.project-card {
+  background-color: var(--bg-card);
+  border-radius: 16px;
+  padding: 2rem;
+  position: relative;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+  will-change: transform;
+}
+
+.project-card:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.tag {
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+  border-radius: 100px;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.tag-restaurante {
+  background-color: var(--tag-restaurante-bg);
+  color: var(--tag-restaurante-text);
+}
+
+.tag-fitness {
+  background-color: var(--tag-fitness-bg);
+  color: var(--tag-fitness-text);
+}
+
+.tag-agro {
+  background-color: var(--tag-agro-bg);
+  color: var(--tag-agro-text);
+}
+
+.tag-gaming {
+  background-color: var(--tag-agro-bg);
+  color: var(--tag-agro-text);
+}
+
+.tag-finance {
+  background-color: var(--tag-finance-bg);
+  color: var(--tag-finance-text);
+}
+
+.project-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--text-main);
+}
+
+.project-desc {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.tech-tag {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.25rem 0.6rem;
+  border-radius: 100px;
+}
+
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 1rem;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--accent);
+}
+
+.view-project {
+  display: flex;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--accent-light);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.view-project:hover {
+  color: #fff;
+}
+
+.ml-1 {
+  margin-left: 0.25rem;
+}
+
+/* Add Card Specifics */
+.add-card {
+  background-color: transparent;
+  border: 1px dashed rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-card:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.add-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-muted);
+  transition: color 0.3s ease;
+}
+
+.add-card:hover .add-card-content {
+  color: var(--text-main);
+}
+
+.add-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.add-card:hover .add-icon {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: scale(1.1);
+}

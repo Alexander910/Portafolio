@@ -1,0 +1,15 @@
+/* The AnimatedKeyboard component now uses React Three Fiber (Three.js) for all styling and animations. 
+   This file is kept for future CSS-based overrides if needed, but currently all logic is in the JSX. */
+
+.keyboard-scene {
+  width: 100%;
+  height: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: grab;
+}
+
+.keyboard-scene:active {
+  cursor: grabbing;
+}

@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --bg-main: #0B0F19; /* Very dark navy */
+  --bg-card: #151C2C; /* Lighter navy for cards */
+  --bg-card-hover: #1A2235;
+  --text-main: #FFFFFF;
+  --text-muted: #8E9BAE; /* Grayish blue for descriptions */
+  --accent: #3B82F6; /* Bright blue */
+  --accent-light: #60A5FA;
+  --border-color: rgba(255, 255, 255, 0.05);
+  
+  /* Tag colors */
+  --tag-restaurante-bg: rgba(239, 68, 68, 0.1);
+  --tag-restaurante-text: #FCA5A5;
+  --tag-fitness-bg: rgba(59, 130, 246, 0.1);
+  --tag-fitness-text: #93C5FD;
+  --tag-agro-bg: rgba(16, 185, 129, 0.1);
+  --tag-agro-text: #6EE7B7;
+  --tag-finance-bg: rgba(245, 158, 11, 0.1);
+  --tag-finance-text: #FBBF24;
+  
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: var(--font-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Utilities */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Gradient Text */
+.text-gradient {
+  background: linear-gradient(90deg, #FFFFFF 0%, #A0B2C6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.text-gradient-blue {
+  background: linear-gradient(90deg, #60A5FA 0%, #3B82F6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glowing Elements */
+.glow-bg {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, rgba(11, 15, 25, 0) 70%);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.theme-green-orange {
+  --bg-main: #0C120C;
+  --bg-card: #141C16;
+  --bg-card-hover: #1A261D;
+  --accent: #10B981;
+  --accent-light: #F97316;
+}
+
+.theme-green-orange .glow-bg {
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, rgba(12, 18, 12, 0) 70%);
+}
+
+.theme-green-orange .text-gradient-blue {
+  background: linear-gradient(90deg, #10B981 0%, #F97316 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.theme-blue-white {
+  --bg-main: #0B1120;
+  --bg-card: #131B2F;
+  --bg-card-hover: #1E293B;
+  --accent: #3B82F6;
+  --accent-light: #93C5FD;
+}
+
+.theme-blue-white .glow-bg {
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, rgba(11, 17, 32, 0) 70%);
+}
+
+.theme-blue-white .text-gradient-blue {
+  background: linear-gradient(90deg, #3B82F6 0%, #FFFFFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.theme-black-white {
+  --bg-main: #050505;
+  --bg-card: #0F0F0F;
+  --bg-card-hover: #1A1A1A;
+  --accent: #E5E5E5;
+  --accent-light: #FFFFFF;
+  --tag-agro-bg: rgba(255, 255, 255, 0.1);
+  --tag-agro-text: #FFFFFF;
+  --tag-fitness-bg: rgba(255, 255, 255, 0.1);
+  --tag-fitness-text: #FFFFFF;
+}
+
+.theme-black-white .glow-bg {
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, rgba(5, 5, 5, 0) 70%);
+}
+
+.theme-black-white .text-gradient-blue {
+  background: linear-gradient(90deg, #E5E5E5 0%, #FFFFFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.theme-black-white .main-btn {
+  color: #000000;
+}
+
+.theme-gold-white {
+  --bg-main: #0C0A06;
+  --bg-card: #161410;
+  --bg-card-hover: #221F19;
+  --accent: #F59E0B;
+  --accent-light: #FDE68A;
+  --tag-finance-bg: rgba(245, 158, 11, 0.1);
+  --tag-finance-text: #FBBF24;
+}
+
+.theme-gold-white .glow-bg {
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.12) 0%, rgba(12, 10, 6, 0) 70%);
+}
+
+.theme-gold-white .text-gradient-blue {
+  background: linear-gradient(90deg, #F59E0B 0%, #FFFFFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
