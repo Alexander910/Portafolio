@@ -72,6 +72,7 @@ const ProjectCard = ({ project, index, isAddCard }) => {
       case 'agrogamer':
       case 'gimnasio-plataforma': return 'theme-black-white';
       case 'iphonebank': return 'theme-gold-white';
+      case 'envios-ya': return 'theme-violet-cyan';
       default: return '';
     }
   };

@@ -44,6 +44,7 @@ const ProjectDetail = () => {
     document.body.classList.remove('theme-blue-white');
     document.body.classList.remove('theme-black-white');
     document.body.classList.remove('theme-gold-white');
+    document.body.classList.remove('theme-violet-cyan');
     
     if (id === 'restaurante-carta-digital') {
       document.body.classList.add('theme-green-orange');
@@ -53,6 +54,8 @@ const ProjectDetail = () => {
       document.body.classList.add('theme-black-white');
     } else if (id === 'iphonebank') {
       document.body.classList.add('theme-gold-white');
+    } else if (id === 'envios-ya') {
+      document.body.classList.add('theme-violet-cyan');
     }
 
     return () => {
@@ -60,6 +63,7 @@ const ProjectDetail = () => {
       document.body.classList.remove('theme-blue-white');
       document.body.classList.remove('theme-black-white');
       document.body.classList.remove('theme-gold-white');
+      document.body.classList.remove('theme-violet-cyan');
     };
   }, [id]);
 
@@ -145,7 +149,7 @@ const ProjectDetail = () => {
                     animate={{ opacity: 1, y: 0, rotateX: 0, rotateY: 0 }}
                     transition={{ delay: 0.2 + (idx * 0.2), duration: 0.6 }}
                   >
-                    <img src={imgUrl} alt={`${project.title} - imagen ${idx + 1}`} />
+                    <img src={imgUrl} alt={idx === 0 && project.imageAlt ? project.imageAlt : `${project.title} - imagen ${idx + 1}`} />
                   </motion.div>
                 ))}
               </div>
@@ -176,9 +180,26 @@ const ProjectDetail = () => {
               ))}
             </div>
             
-            <a href={project.link} className="main-btn" target="_blank" rel="noopener noreferrer">
-              Visitar Proyecto <ExternalLink size={18} />
-            </a>
+            {project.modules ? (
+              <div className="project-modules">
+                <span className="modules-label">MÓDULOS DE LA PLATAFORMA</span>
+                <div className="modules-grid">
+                  {project.modules.map((module) => (
+                    <a key={module.title} href={module.link} className="module-link" target="_blank" rel="noopener noreferrer">
+                      <span className="module-link-copy">
+                        <strong>{module.title}</strong>
+                        <small>{module.description}</small>
+                      </span>
+                      <ExternalLink size={17} />
+                    </a>
+                  ))}
+                </div>
+              </div>
+            ) : (
+              <a href={project.link} className="main-btn" target="_blank" rel="noopener noreferrer">
+                Visitar Proyecto <ExternalLink size={18} />
+              </a>
+            )}
           </div>
         </div>
 

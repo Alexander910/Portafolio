@@ -19,6 +19,8 @@
   --tag-agro-text: #6EE7B7;
   --tag-finance-bg: rgba(245, 158, 11, 0.1);
   --tag-finance-text: #FBBF24;
+  --tag-pedidos-bg: rgba(139, 92, 246, 0.16);
+  --tag-pedidos-text: #C4B5FD;
   
   --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
@@ -166,6 +168,27 @@ button {
 
 .theme-gold-white .text-gradient-blue {
   background: linear-gradient(90deg, #F59E0B 0%, #FFFFFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.theme-violet-cyan {
+  --bg-main: #0b1022;
+  --bg-card: #151936;
+  --bg-card-hover: #1b2146;
+  --accent: #8B5CF6;
+  --accent-light: #67E8F9;
+  --tag-pedidos-bg: rgba(139, 92, 246, 0.18);
+  --tag-pedidos-text: #C4B5FD;
+}
+
+.theme-violet-cyan .glow-bg {
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.18) 0%, rgba(11, 16, 34, 0) 70%);
+}
+
+.theme-violet-cyan .text-gradient-blue {
+  background: linear-gradient(90deg, #C4B5FD 0%, #67E8F9 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

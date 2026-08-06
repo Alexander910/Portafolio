@@ -99,7 +99,8 @@ const IndustriesShowcase = () => {
     ecommerce: { x: '82%', y: '60%' },
     gimnasios: { x: '50%', y: '84%' },
     finanzas: { x: '18%', y: '60%' },
-    agropecuaria: { x: '25%', y: '25%' }
+    agropecuaria: { x: '25%', y: '25%' },
+    'envios-ya': { x: '50%', y: '16%' }
   };
 
   return (

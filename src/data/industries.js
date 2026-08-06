@@ -92,6 +92,29 @@ export const industries = [
     features: ['Gráficos Interactivos', 'Facturación Integrada', 'Conciliación de Cuentas', 'Módulo de Egresos']
   },
   {
+    id: 'envios-ya',
+    name: 'Envios YA',
+    title: 'Envios YA · Plataforma de Pedidos',
+    iconName: 'Truck',
+    goalId: 'automatizar',
+    shortDesc: 'Un ecosistema para captar pedidos, atender clientes, administrar la operación y coordinar entregas.',
+    fullDesc: 'Envíos YA reúne los puntos clave de una operación de pedidos en una sola solución: una landing comercial, portal para clientes, panel de administración y una aplicación PWA para el equipo operativo.',
+    image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&q=80&w=800',
+    colorClass: 'pedidos',
+    colorTheme: '#8B5CF6',
+    metric: {
+      value: '4',
+      label: 'Módulos conectados'
+    },
+    benefits: [
+      'Landing para captar nuevos negocios',
+      'Portal de autoservicio y seguimiento para clientes',
+      'Administración centralizada de pedidos y catálogo',
+      'PWA móvil para coordinar entregas y rutas'
+    ],
+    features: ['Landing Comercial', 'Portal de Clientes', 'Panel Administrativo', 'Pilot PWA']
+  },
+  {
     id: 'agropecuaria',
     name: 'Agro',
     title: 'Agro & Sistemas Internos',
@@ -131,7 +154,7 @@ export const goals = [
     title: 'Automatizar procesos',
     desc: 'Reduce tareas manuales repetitivas, disminuye el error humano y acelera tus tiempos de respuesta.',
     metric: 'Horas administrativas ahorradas: 12h/semana',
-    industriesAssociated: ['restaurantes', 'agropecuaria']
+    industriesAssociated: ['restaurantes', 'agropecuaria', 'envios-ya']
   },
   {
     id: 'controlar',
@@ -139,7 +162,7 @@ export const goals = [
     title: 'Controlar tu negocio',
     desc: 'Obtén visibilidad absoluta con reportes en tiempo real, inventarios inteligentes y análisis financiero.',
     metric: 'Precisión contable y de stock: 99.8%',
-    industriesAssociated: ['finanzas', 'agropecuaria']
+    industriesAssociated: ['finanzas', 'agropecuaria', 'envios-ya']
   },
   {
     id: 'gestionar',
@@ -147,6 +170,6 @@ export const goals = [
     title: 'Gestionar clientes',
     desc: 'Optimiza la retención de tus comensales o alumnos mediante suscripciones, agendas y fidelización.',
     metric: 'Incremento en retención de usuarios: +40%',
-    industriesAssociated: ['gimnasios', 'restaurantes']
+    industriesAssociated: ['gimnasios', 'restaurantes', 'envios-ya']
   }
 ];

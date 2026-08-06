@@ -79,5 +79,43 @@ export const projects = [
       'https://images.unsplash.com/photo-1616803140344-6682afb13cda?auto=format&fit=crop&q=80&w=800',
       'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800'
     ]
+  },
+  {
+    id: 'envios-ya',
+    title: 'Envios YA',
+    category: 'LOGÍSTICA',
+    description: 'Ecosistema integral de pedidos y entregas que conecta la experiencia comercial, los clientes, la administración y el equipo operativo.',
+    tags: ['React', 'PWA', 'Logística'],
+    status: 'En línea',
+    categoryColor: 'pedidos',
+    image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&q=80&w=800',
+    imageAlt: 'Equipo coordinando pedidos y entregas desde una plataforma digital.',
+    images: [
+      'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&q=80&w=800',
+      'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800',
+      'https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&q=80&w=800'
+    ],
+    modules: [
+      {
+        title: 'Landing comercial',
+        description: 'Presentación de la solución y punto de entrada para nuevos negocios.',
+        link: 'https://pedidos-landing.vercel.app'
+      },
+      {
+        title: 'Portal de clientes',
+        description: 'Autoservicio para consultar productos, realizar pedidos y darles seguimiento.',
+        link: 'https://pedidos-client-portal.vercel.app/login'
+      },
+      {
+        title: 'Panel administrativo',
+        description: 'Control central de pedidos, catálogo, clientes y operación diaria.',
+        link: 'https://pedidos-admin-web.vercel.app'
+      },
+      {
+        title: 'Pilot PWA',
+        description: 'Herramienta móvil para asignar entregas, consultar rutas y operar en campo.',
+        link: 'https://pedidos-pilot-pwa.vercel.app'
+      }
+    ]
   }
 ];
