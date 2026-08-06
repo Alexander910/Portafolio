@@ -97,8 +97,8 @@ export const industries = [
     title: 'Envios YA · Plataforma de Pedidos',
     iconName: 'Truck',
     goalId: 'automatizar',
-    shortDesc: 'Un ecosistema para captar pedidos, atender clientes, administrar la operación y coordinar entregas.',
-    fullDesc: 'Envíos YA reúne los puntos clave de una operación de pedidos en una sola solución: una landing comercial, portal para clientes, panel de administración y una aplicación PWA para el equipo operativo.',
+    shortDesc: 'Una solución para recibir pedidos, atender empresas, gestionar ventas mayoristas y coordinar entregas.',
+    fullDesc: 'Envios YA reúne lo que necesita una operación de pedidos: un marketplace para negocios y restaurantes, un portal para empresas afiliadas, un portal para mayoristas y una app móvil para los pilotos de entrega.',
     image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&q=80&w=800',
     colorClass: 'pedidos',
     colorTheme: '#8B5CF6',
@@ -107,12 +107,12 @@ export const industries = [
       label: 'Módulos conectados'
     },
     benefits: [
-      'Landing para captar nuevos negocios',
-      'Portal de autoservicio y seguimiento para clientes',
-      'Administración centralizada de pedidos y catálogo',
-      'PWA móvil para coordinar entregas y rutas'
+      'Marketplace para negocios y restaurantes afiliados',
+      'Portal para empresas afiliadas y seguimiento de pedidos',
+      'Portal para gestionar ventas y pedidos mayoristas',
+      'App móvil para pilotos, rutas y entregas'
     ],
-    features: ['Landing Comercial', 'Portal de Clientes', 'Panel Administrativo', 'Pilot PWA']
+    features: ['Marketplace', 'Empresas afiliadas', 'Mayoristas', 'App para el piloto']
   },
   {
     id: 'agropecuaria',

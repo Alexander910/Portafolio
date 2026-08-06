@@ -97,24 +97,32 @@ export const projects = [
     ],
     modules: [
       {
-        title: 'Landing comercial',
-        description: 'Presentación de la solución y punto de entrada para nuevos negocios.',
-        link: 'https://pedidos-landing.vercel.app'
+        title: 'Marketplace para negocios y restaurantes',
+        description: 'Vitrina digital donde los negocios afiliados muestran su oferta y reciben pedidos.',
+        link: 'https://pedidos-landing.vercel.app',
+        image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800',
+        imageAlt: 'Restaurante moderno listo para atender pedidos de clientes.'
       },
       {
-        title: 'Portal de clientes',
-        description: 'Autoservicio para consultar productos, realizar pedidos y darles seguimiento.',
-        link: 'https://pedidos-client-portal.vercel.app/login'
+        title: 'Portal para empresas afiliadas',
+        description: 'Espacio para consultar productos, realizar pedidos y revisar el estado de cada compra.',
+        link: 'https://pedidos-client-portal.vercel.app/login',
+        image: 'https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&q=80&w=800',
+        imageAlt: 'Persona realizando un pedido desde una tableta.'
       },
       {
-        title: 'Panel administrativo',
-        description: 'Control central de pedidos, catálogo, clientes y operación diaria.',
-        link: 'https://pedidos-admin-web.vercel.app'
+        title: 'Portal para mayoristas',
+        description: 'Centro de control para administrar pedidos grandes, clientes, productos y la operación diaria.',
+        link: 'https://pedidos-admin-web.vercel.app',
+        image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800',
+        imageAlt: 'Panel con datos y métricas para administrar una operación comercial.'
       },
       {
-        title: 'Pilot PWA',
-        description: 'Herramienta móvil para asignar entregas, consultar rutas y operar en campo.',
-        link: 'https://pedidos-pilot-pwa.vercel.app'
+        title: 'App para el piloto',
+        description: 'Aplicación móvil para ver entregas asignadas, consultar rutas y marcar pedidos entregados.',
+        link: 'https://pedidos-pilot-pwa.vercel.app',
+        image: 'https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&q=80&w=800',
+        imageAlt: 'Vehículo de reparto listo para realizar entregas.'
       }
     ]
   }

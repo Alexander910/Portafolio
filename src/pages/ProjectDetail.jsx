@@ -186,6 +186,7 @@ const ProjectDetail = () => {
                 <div className="modules-grid">
                   {project.modules.map((module) => (
                     <a key={module.title} href={module.link} className="module-link" target="_blank" rel="noopener noreferrer">
+                      <img src={module.image} alt={module.imageAlt} className="module-image" />
                       <span className="module-link-copy">
                         <strong>{module.title}</strong>
                         <small>{module.description}</small>
