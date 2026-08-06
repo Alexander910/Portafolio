@@ -166,11 +166,13 @@ const ProjectDetail = () => {
           </div>
 
           <div className="project-detail-header">
-            <div style={{ display: 'flex', justifyContent: 'center' }}>
-              <div className={`tag tag-${project.categoryColor}`} style={{ margin: '0 auto' }}>
-                {project.category}
+            {project.category && (
+              <div style={{ display: 'flex', justifyContent: 'center' }}>
+                <div className={`tag tag-${project.categoryColor}`} style={{ margin: '0 auto' }}>
+                  {project.category}
+                </div>
               </div>
-            </div>
+            )}
             <h1 className="detail-title text-gradient-blue" style={{ paddingBottom: '0.2rem' }}>{project.title}</h1>
             <p className="detail-desc">{project.description}</p>
             

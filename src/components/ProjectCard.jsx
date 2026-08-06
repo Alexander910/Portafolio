@@ -91,9 +91,11 @@ const ProjectCard = ({ project, index, isAddCard }) => {
       className={`project-card ${getThemeClass(project.id)}`}
     >
       <div className="card-content" style={{ transform: "translateZ(30px)" }}>
-        <div className={`tag tag-${project.categoryColor}`}>
-          {project.category}
-        </div>
+        {project.category && (
+          <div className={`tag tag-${project.categoryColor}`}>
+            {project.category}
+          </div>
+        )}
         
         <h3 className="project-title">{project.title}</h3>
         <p className="project-desc">{project.description}</p>

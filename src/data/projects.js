@@ -82,8 +82,7 @@ export const projects = [
   },
   {
     id: 'envios-ya',
-    title: 'Envios YA',
-    category: 'LOGÍSTICA',
+    title: 'Sistema de mensajería local escalable',
     description: 'Ecosistema integral de pedidos y entregas que conecta la experiencia comercial, los clientes, la administración y el equipo operativo.',
     tags: ['React', 'PWA', 'Logística'],
     status: 'En línea',
